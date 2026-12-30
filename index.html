@@ -1,59 +1,59 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did You Turn It Off? | Go and look</title>
+<meta name="description" content="A lamp shop page where a house goes dark, one switch is checked again and everything comes back on as you scroll.">
+<link rel="icon" href="img/sw.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Did You Turn It Off?</a>
+  <nav aria-label="Main"><a href="#make">House</a><a href="#menu">Lamps</a><a href="#about">Moths</a><a href="#find">Dark</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Did you</i></span> <span><i>turn it off?</i></span></h1>
+  <label class="tog"><input type="checkbox" checked><svg viewBox="-160 -90 320 180" aria-hidden="true"><g transform="translate(0 0) scale(1)"><rect x="-150" y="-72" width="300" height="144" rx="72" fill="#0d3a47"/><rect class="tk" x="-138" y="-60" width="276" height="120" rx="60" fill="#2b7a8c"/><g class="kn" transform="translate(-78 0)"><circle r="60" cy="7" fill="#00000030"/><circle r="58" fill="#eafcff"/><circle r="46" fill="#c9eef5"/><path d="M-14-18V18M0-18V18M14-18V18" stroke="#6fb4c2" stroke-width="7" stroke-linecap="round"/></g></g></svg><span class="skip">Turn the light on or off</span></label>
+  <div class="say"><p>Six lamps and one very big switch. Go on, press it. Everybody does.</p><a class="btn" href="#menu">See the lamps</a></div>
+</div></section>
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="ho"><rect width="600" height="600" rx="40"/></clipPath></defs><g clip-path="url(#ho)"><rect width="600" height="600" fill="#0b2c3a"/><g fill="#cfe9ef"><circle cx="33" cy="71" r="1.8"/><circle cx="86" cy="26" r="3.0"/><circle cx="92" cy="47" r="2.3"/><circle cx="508" cy="29" r="2.4"/><circle cx="328" cy="117" r="3.1"/><circle cx="504" cy="51" r="2.3"/><circle cx="221" cy="117" r="3.4"/><circle cx="105" cy="39" r="2.0"/><circle cx="151" cy="73" r="2.7"/><circle cx="167" cy="20" r="2.3"/><circle cx="227" cy="82" r="3.4"/><circle cx="407" cy="77" r="2.7"/><circle cx="399" cy="26" r="3.3"/><circle cx="457" cy="116" r="3.1"/><circle cx="240" cy="64" r="1.7"/><circle cx="375" cy="27" r="1.6"/><circle cx="137" cy="38" r="2.2"/><circle cx="49" cy="20" r="1.8"/><circle cx="77" cy="60" r="1.6"/><circle cx="510" cy="88" r="1.8"/><circle cx="161" cy="58" r="2.2"/><circle cx="89" cy="113" r="3.5"/></g><circle cx="510" cy="66" r="30" fill="#f4fdff"/><circle cx="524" cy="56" r="26" fill="#0b2c3a"/><path d="M40 140L300 30L560 140V160H40Z" fill="#ff7a4d"/><rect x="450" y="40" width="42" height="80" fill="#d95a30"/><rect x="62" y="150" width="476" height="282" fill="#2b7a8c"/><g><g class="wn"><rect x="88" y="162" width="100" height="96" rx="8" fill="#0d3a47"/><rect class="wf" x="96" y="170" width="84" height="80" rx="4"/><path d="M138 170V250M96 208H180" stroke="#0d3a47" stroke-width="7"/></g><g class="wn"><rect x="250" y="162" width="100" height="96" rx="8" fill="#0d3a47"/><rect class="wf" x="258" y="170" width="84" height="80" rx="4"/><path d="M300 170V250M258 208H342" stroke="#0d3a47" stroke-width="7"/></g><g class="wn"><rect x="412" y="162" width="100" height="96" rx="8" fill="#0d3a47"/><rect class="wf" x="420" y="170" width="84" height="80" rx="4"/><path d="M462 170V250M420 208H504" stroke="#0d3a47" stroke-width="7"/></g><g class="wn"><rect x="88" y="292" width="100" height="96" rx="8" fill="#0d3a47"/><rect class="wf" x="96" y="300" width="84" height="80" rx="4"/><path d="M138 300V380M96 338H180" stroke="#0d3a47" stroke-width="7"/></g><g class="wn"><rect x="412" y="292" width="100" height="96" rx="8" fill="#0d3a47"/><rect class="wf" x="420" y="300" width="84" height="80" rx="4"/><path d="M462 300V380M420 338H504" stroke="#0d3a47" stroke-width="7"/></g></g><rect x="250" y="296" width="100" height="136" rx="10" fill="#0d3a47"/><rect class="wf" x="262" y="308" width="76" height="40" rx="6"/><circle cx="330" cy="380" r="6" fill="#ffc83d"/><g id="pp"><circle cy="-26" r="17" fill="#c98a5e"/><path d="M-24 34Q-24-8 0-8Q24-8 24 34Z" fill="#ff7a4d"/><path d="M-18-32Q-14-50 4-46Q22-42 18-28Q6-36-18-32Z" fill="#241510"/></g><g id="eq"><g fill="#fff"><circle cx="-13" r="10"/><circle cx="13" r="10"/></g><circle cx="-11" r="4.6" fill="#0d3a47"/><circle cx="15" r="4.6" fill="#0d3a47"/></g><rect y="430" width="600" height="14" fill="#0d3a47"/><rect y="444" width="600" height="156" fill="#d3f1f7"/><g transform="translate(300 520)"><rect x="-122" y="-60" width="244" height="120" rx="60" fill="#0d3a47"/><rect id="tk" x="-112" y="-50" width="224" height="100" rx="50"/><g id="kn"><circle r="46" cy="6" fill="#00000030"/><circle r="45" fill="#fff"/><path d="M-11-14V14M0-14V14M11-14V14" stroke="#6fb4c2" stroke-width="6" stroke-linecap="round"/></g></g><g id="mo"><path d="M0 0Q-26-26-34-4Q-28 14 0 4Q28 14 34-4Q26-26 0 0Z" fill="#fff4d6"/><ellipse rx="5" ry="13" fill="#7d5a3a"/></g></g></svg></div>
+  <div><h2>Good night. Probably</h2><ol id="steps">
+    <li><h3>Everything is on</h3><p>It looks like a cruise ship.</p></li>
+    <li><h3>Click</h3><p>Dark. Lovely. Into bed.</p></li>
+    <li><h3>Is the kitchen off?</h3><p>You are warm. The floor is not.</p></li>
+    <li><h3>It was off</h3><p>And now it is on. All of it.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <title>Skeuomorphic toggle switch - Bedimcode</title>
-   </head>
-   <body>
-      <div class="container">
-         <!--=============== TOGGLE OFF ===============-->
-         <div class="toggle">
-            <label class="toggle__base">
-               <input type="checkbox" class="toggle__check">
-               <img src="assets/img/toggle-img.png" alt="toggle image" class="toggle__img">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Things that glow</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-               <div class="toggle__button">
-                  <div class="toggle__button-1"></div>
-                  <div class="toggle__button-2">
-                     <span class="toggle__line"></span>
-                     <span class="toggle__line"></span>
-                     <span class="toggle__line"></span>
-                  </div>
-               </div>
-
-               <span class="toggle__on"></span>
-               <span class="toggle__off"></span>
-
-               <img src="assets/img/toggle-img.png" alt="toggle image" class="toggle__radial">
-            </label>
-         </div>
-
-         <!--=============== TOGGLE ON ===============-->
-         <div class="toggle">
-            <label class="toggle__base">
-               <input type="checkbox" class="toggle__check" checked>
-               <img src="assets/img/toggle-img.png" alt="toggle image" class="toggle__img">
-
-               <div class="toggle__button">
-                  <div class="toggle__button-1"></div>
-                  <div class="toggle__button-2">
-                     <span class="toggle__line"></span>
-                     <span class="toggle__line"></span>
-                     <span class="toggle__line"></span>
-                  </div>
-               </div>
-
-               <span class="toggle__on"></span>
-               <span class="toggle__off"></span>
-
-               <img src="assets/img/toggle-img.png" alt="toggle image" class="toggle__radial">
-            </label>
-         </div>
-      </div>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">About the moths</h2><p class="rise">They are not here for you. They think your lamp is the moon, and they are a bit embarrassed about it.</p><p class="rise">Open the window, turn off the light, wait one minute. Say sorry in the dark. They go.</p></div>
+  <div class="pic2 rise"><img src="img/globe.webp" alt="A round hanging lamp that glows yellow" width="526" height="669" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/torch.webp" alt="An orange torch with a beam of light" width="578" height="386" loading="lazy"></div>
+  <div><h2 class="rise">What was that noise?</h2><p class="rise">The fridge. It is nearly always the fridge. If it was not the fridge, buy the torch.</p><p class="rise"><a class="btn" href="#menu">Choose a lamp</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(33vw,528px)"><span style="--i:0">C</span><span style="--i:1">l</span><span style="--i:2">i</span><span style="--i:3">c</span><span style="--i:4">k</span></p><div class="wrap foot"><p>Yes. We checked. Twice.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
